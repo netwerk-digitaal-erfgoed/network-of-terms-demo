@@ -91,5 +91,9 @@
     "TimeoutError": "The terminology source did not respond in time",
     "NotFoundError": "No term found with this URI",
     "Error": "An error occurred"
+  },
+  "statusAnnouncements": {
+    "label": "Service announcements",
+    "link": "More on the status page"
   }
 }

@@ -94,6 +94,8 @@
       </div>
     </nav>
 
+    <StatusAnnouncements />
+
     <div class="container px-3 pt-3 pb-md-4 mx-auto">
       <router-view :key="$route.fullPath" />
     </div>
@@ -208,6 +210,7 @@ import {useI18n} from 'vue-i18n';
 import {useRoute} from 'vue-router';
 import {computed, defineComponent} from 'vue';
 import LanguageToggle from './components/LanguageToggle.vue';
+import StatusAnnouncements from './components/StatusAnnouncements.vue';
 import {ArrowTopRightOnSquareIcon} from '@heroicons/vue/16/solid';
 import githubSvg from './assets/github.svg?raw';
 import twitterSvg from './assets/twitter.svg?raw';
@@ -222,6 +225,7 @@ export default defineComponent({
   name: 'App',
   components: {
     LanguageToggle,
+    StatusAnnouncements,
     ArrowTopRightOnSquareIcon,
   },
   setup() {

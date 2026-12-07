@@ -91,5 +91,9 @@
     "TimeoutError": "De terminologiebron reageerde niet op tijd",
     "NotFoundError": "Geen term gevonden met deze URI",
     "Error": "Er is een fout opgetreden"
+  },
+  "statusAnnouncements": {
+    "label": "Servicemeldingen",
+    "link": "Meer op de statuspagina"
   }
 }
