@@ -25,7 +25,7 @@
     "@vue/eslint-config-typescript": "^14.6.0",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vue-tsc": "^3.4.1"
   }
